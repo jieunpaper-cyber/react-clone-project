@@ -10,7 +10,7 @@ function QuickMenu() {
         완벽한 여행 준비를 위한 <strong>구석구석 서비스</strong>
       </SectionTitle>
 
-      <Swiper slidesPerView="auto" spaceBetween={22.75} className="pt8!">
+      <Swiper slidesPerView="auto" spaceBetween={22.75} className="pt-8!">
         {quickMenuItems.map((item) => (
           <SwiperSlide key={item.label} className="w-30.5!">
             <QuickMenuItem icon={item.icon} label={item.label} />
